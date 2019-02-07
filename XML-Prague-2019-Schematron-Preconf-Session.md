@@ -13,3 +13,7 @@
   * Simple templating mechanism for later binding of computed values that are the same for each localization
 
 Your favorite feature?
+
+Open questions:
+
+* Is the namespace `http://www.xproc.org/ns/xvrl` ok? It is not intended as an XProc-only format after all.
