@@ -11,9 +11,19 @@
   * fixed severity vocabulary (info, warning, error, fatal-error)
   * Flexible error categorizations
   * Simple templating mechanism for later binding of computed values that are the same for each localization
+* More requirements listed in the [README](https://github.com/xproc/xvrl/blob/master/README.md)
 
-Your favorite feature?
+### What we have
 
-Open questions:
+ * A preliminary [RNC schema](https://github.com/xproc/xvrl/blob/master/schema/xvrl.rnc)
+ * A [sample report](https://github.com/xproc/xvrl/blob/master/sample/sample1.xml)
+ * XML Calabash 2.0 already creates XVRL reports (according to a previous version of the schema)
+
+### What we need
+
+ * Your favorite feature
+ * Your feedback
+
+### Open questions
 
 * Is the namespace `http://www.xproc.org/ns/xvrl` ok? It is not intended as an XProc-only format after all.
